@@ -42,3 +42,5 @@ Vídeo mostrando a montagem, os testes e a explicação disponível no [YouTube]
 
 ### Outros Documentos
 Artigo sobre o desenvolvimento da plataforma que foi utilizado para fazer a montagem dos robôs. Pode ser acessado [Aqui](https://drive.google.com/file/d/1LlSoqnxRJxKvT63tTiG0LfdUopCxfdk5/view?usp=sharing).
+
+Fotos do processo de montagem do robô, utilizando as peças da Plataforma Modular de Robótica. Pode ser acessado [Aqui](https://drive.google.com/drive/folders/1N_-XgGBcnk-5dt1M6sPoebu-WvwQujPW?usp=sharing).
