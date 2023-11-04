@@ -39,3 +39,6 @@ Utilizado para fazer o controle do robô via teclado. Sendo instalado por <a hre
 
 ### Montagem e Explicação Sobre o Robô
 Vídeo mostrando a montagem, os testes e a explicação disponível no [YouTube](https://youtu.be/fbeELkL6cuc)
+
+### Outros Documentos
+Artigo sobre o desenvolvimento da plataforma que foi utilizado para fazer a montagem dos robôs. Pode ser acessado [Aqui](https://drive.google.com/file/d/1LlSoqnxRJxKvT63tTiG0LfdUopCxfdk5/view?usp=sharing).
